@@ -89,7 +89,6 @@ The sounder node currently exposes:
 
 - *list any entities exposed in the final version*
 
-
 ## Sounder Node
 
 ### Microcontrollers
@@ -219,7 +218,7 @@ Its role is:
 
 The system should continue functioning as an alarm even if Home Assistant is unavailable.
 
---
+---
 
 # Detector Script
 
@@ -264,13 +263,9 @@ FIRE
 
 messages.
 
----
-
 ## Detector Health Logic
 
 Tracks the age of the most recent valid advertisement.  Raises a fault condition if advertisements stop arriving.
-
----
 
 ## Alarm Latching
 
@@ -281,8 +276,6 @@ On receipt of `FIRE`, the sounder:
 - Maintains alarm until manually cleared
 
 The sounder does not automatically clear.
-
----
 
 ## Home Assistant Integration
 
@@ -319,7 +312,7 @@ This was rejected because it created a dependency on:
 - Home Assistant
 - Cluster availability
 
-to generate a local alarm.
+to generate a local alarm. A pair of ESP32s communicating via ESP-NOW was the next idea.
 
 ---
 
